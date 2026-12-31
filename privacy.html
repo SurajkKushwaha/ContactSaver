@@ -18,21 +18,31 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;font-si
 <h1>Privacy <span>Policy</span></h1>
 <p class="date">Effective date: 31 December 2026</p>
 <section class="card"><h2>Data we access</h2><ul>
-<li>The Google Sheet whose link you enter (read only): student names, mobile numbers, batch dates and times.</li>
-<li>Google Contacts: to find existing numbers, create contacts and labels and, only if you choose, add a batch tag to an existing contact’s name. Google’s permission also allows deleting contacts, but BatchSync does not delete them.</li>
-<li>Google Drive: only files the app creates or you open with it.</li>
-<li>Your email address, to check that you are allowed to use the app, and a display name if you add one.</li></ul></section>
-<section class="card"><h2>How we use it</h2><p>Only to save students as contacts, avoid duplicates, show results and keep your logs.</p></section>
-<section class="card"><h2>Where it is stored</h2><ul>
-<li>Contacts and labels: your Google Contacts.</li>
-<li>Logs (names, numbers, batches and results): a “ContactSaver Logs” spreadsheet in your Google Drive.</li>
-<li>Display name: a “ContactSaver Profile” file in your Drive.</li>
-<li>Sign-in: encrypted data in your browser’s local storage for up to 30 days. Signing out removes it.</li>
-<li>The app runs on Streamlit Community Cloud, which processes data in server memory and may keep technical logs.</li>
-<li>The desktop version keeps its login token, sheet link and logs on the computer running it.</li></ul>
-<p>BatchSync has no database of its own.</p></section>
+<li>The Google Sheet whose link you enter: student names, mobile numbers, batch dates and times.</li>
+<li>Google Contacts: to find existing numbers, create contacts and labels and, only if you choose, add a batch tag to an existing contact’s name.</li>
+<li>Google Drive: to keep your logs and display name.</li>
+<li>Your email address, and a display name if you add one.</li></ul></section>
+<section class="card"><h2>How we use it</h2><p>Only to save students as contacts, avoid duplicates, show results, keep your logs and check that you are allowed to use the app.</p></section>
+<section class="card"><h2>Your data stays in your accounts</h2>
+<p>BatchSync has no database. We do not keep a copy of your student data or contacts on a system of our own.</p>
+<ul>
+<li><b>Contacts and batch labels:</b> in your Google Contacts, and on phones that sync that account.</li>
+<li><b>Student sheet:</b> in the Google Drive of its owner. BatchSync only reads it.</li>
+<li><b>Logs:</b> in the “ContactSaver Logs” spreadsheet in your Google Drive.</li>
+<li><b>Display name:</b> in the “ContactSaver Profile” file in your Drive.</li>
+<li><b>Sign-in:</b> encrypted in your browser, for up to 30 days. Signing out removes it.</li>
+</ul>
+<p>While you use the web app, student rows, your email and your login are processed in memory on Streamlit Community Cloud, which may keep technical logs. The list of allowed email addresses is stored in the app’s settings there. The desktop version keeps its login token, sheet link and logs on your computer.</p></section>
+<section class="card"><h2>Access you give</h2>
+<ul>
+<li><b>Google Contacts:</b> view, create, edit and delete. BatchSync does not delete contacts.</li>
+<li><b>Google Sheets:</b> read only. Google grants this for your spreadsheets generally; BatchSync reads the one whose link you enter.</li>
+<li><b>Google Drive:</b> only files the app creates or you open with it.</li>
+<li><b>Email address:</b> to check that you are allowed to sign in.</li>
+</ul>
+<p>You can remove all access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. This does not delete contacts or files already saved.</p></section>
 <section class="card"><h2>Sharing and Limited Use</h2><p>We do not sell Google user data, use it for advertising or use it to train AI models. Contacts may appear on devices signed in to the account, and in apps you allow to read contacts, such as WhatsApp.</p>
 <p>BatchSync’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p></section>
-<section class="card"><h2>Retention and deletion</h2><p>Contacts, logs and your display name stay until you delete them. Logs can be deleted in the app; files can also be deleted in Google Drive. Remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Students can ask for their details to be removed by writing to <a href="mailto:workconnect.suraj@gmail.com">workconnect.suraj@gmail.com</a>.</p></section>
+<section class="card"><h2>Retention and deletion</h2><p>Contacts, logs and your display name stay until you delete them. Logs can be deleted in the app; files can also be deleted in Google Drive. Students can ask for their details to be removed by writing to <a href="mailto:workconnect.suraj@gmail.com">workconnect.suraj@gmail.com</a>.</p></section>
 <footer>BatchSync by ConsoleFlare · Not affiliated with Google or WhatsApp · <a href="mailto:workconnect.suraj@gmail.com">workconnect.suraj@gmail.com</a></footer>
 </div></body></html>
